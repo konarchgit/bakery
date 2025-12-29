@@ -1,0 +1,247 @@
+.cart-section {
+    background-color: var(--color-bg);
+    min-height: 60vh;
+}
+
+.cart-grid-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+/* Left Column */
+.cart-header-row {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    font-family: var(--font-heading);
+    color: var(--color-text);
+}
+
+.cart-item-row {
+    display: flex;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.c-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.c-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.c-details {
+    flex: 1;
+}
+
+.c-title-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.c-title-row h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.c-item-total-mobile {
+    display: none;
+    font-weight: 700;
+}
+
+.c-price-row {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.current-price {
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.save-badge {
+    background: #A0522D;
+    color: white;
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.c-desc {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    max-width: 90%;
+}
+
+.c-actions-row {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.qty-selector-sm {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    height: 35px;
+}
+
+.qty-selector-sm button {
+    width: 30px;
+    height: 100%;
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: var(--color-text);
+}
+
+.qty-selector-sm input {
+    width: 30px;
+    height: 100%;
+    border: none;
+    text-align: center;
+    outline: none;
+    font-weight: 600;
+}
+
+.btn-remove-link {
+    background: none;
+    border: none;
+    color: var(--color-text-light);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.btn-remove-link:hover {
+    color: #ff4d4f;
+}
+
+.c-total-desktop {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--color-text);
+    min-width: 80px;
+    text-align: right;
+}
+
+/* Right Column: Summary */
+.cart-summary-box {
+    background: white;
+    /* Or light beige depending on theme */
+    padding: 2rem;
+    border-radius: 12px;
+    /* box-shadow: 0 5px 20px rgba(0,0,0,0.05); */
+    background-color: #F9F5F1;
+    /* Light beige from screenshot */
+}
+
+.summary-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-text);
+}
+
+.coupon-dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    cursor: pointer;
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.summary-row.total-row {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--color-text);
+}
+
+.btn-checkout {
+    width: 100%;
+    background-color: #8B4513;
+    /* Saddle Brown roughly matching image */
+    color: white;
+    border: none;
+    padding: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: opacity 0.3s;
+}
+
+.btn-checkout:hover {
+    opacity: 0.9;
+}
+
+.empty-cart-msg h3 {
+    font-family: var(--font-heading);
+    margin-bottom: 1rem;
+}
+
+.btn-shop-empty {
+    display: inline-block;
+    background: var(--color-primary);
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+    .cart-grid-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .c-total-desktop {
+        display: none;
+    }
+
+    .c-item-total-mobile {
+        display: block;
+    }
+
+    .cart-header-row .text-right {
+        display: none;
+    }
+}

@@ -1,0 +1,187 @@
+.how-it-works-section {
+    background-color: #111827;
+    /* Dark slate background */
+    padding: 6rem 0;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Add a subtle background pattern if possible later */
+
+.hiw-header {
+    margin-bottom: 4rem;
+}
+
+.hiw-tag {
+    color: white;
+    opacity: 0.9;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 1rem;
+}
+
+.hiw-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    line-height: 1.2;
+    color: white;
+}
+
+.hiw-title em {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-weight: 400;
+    color: white;
+    /* Or slightly off-white */
+}
+
+/* Grid Layout */
+.hiw-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+/* Left Text Block */
+.hiw-text-block {
+    padding-right: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hiw-text-block h3 {
+    font-family: var(--font-body);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1.3;
+}
+
+.hiw-text-block p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 2rem;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.hiw-list {
+    list-style: none;
+    margin-bottom: 2.5rem;
+}
+
+.hiw-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+}
+
+.check-white {
+    color: white;
+    background-color: transparent;
+    border-radius: 50%;
+    font-size: 1rem;
+}
+
+.btn-brown-solid {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+    width: fit-content;
+}
+
+.btn-brown-solid:hover {
+    background-color: var(--color-secondary);
+    transform: translateY(-2px);
+}
+
+.arrow-sm {
+    font-size: 0.8rem;
+}
+
+/* Step Cards */
+.hiw-card {
+    border-radius: 24px;
+    height: 420px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.hiw-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-num-badge {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.hiw-overlay-gradient {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    color: white;
+}
+
+.hiw-overlay-gradient h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+.hiw-overlay-gradient p {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+    .hiw-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .hiw-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hiw-title {
+        font-size: 2rem;
+    }
+}

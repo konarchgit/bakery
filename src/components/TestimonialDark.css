@@ -1,0 +1,185 @@
+.testimonial-dark-section {
+    background-color: #111827;
+    /* Dark slate */
+    padding: 6rem 0;
+    color: white;
+    overflow: hidden;
+}
+
+.t-dark-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.t-tag {
+    color: white;
+    opacity: 0.9;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 1rem;
+}
+
+.t-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 3rem;
+}
+
+.t-title em {
+    font-style: italic;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.t-quote-box {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.quote-mark {
+    position: absolute;
+    top: -20px;
+    left: -10px;
+    font-size: 4rem;
+    color: var(--color-primary);
+    opacity: 0.3;
+    font-family: serif;
+}
+
+.t-quote-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+    position: relative;
+    z-index: 1;
+}
+
+.t-user-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 4rem;
+}
+
+.t-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.t-user-info h4 {
+    font-size: 1rem;
+    margin-bottom: 0;
+    color: white;
+}
+
+.t-user-info span {
+    font-size: 0.85rem;
+    color: var(--color-primary);
+    /* Use brand color for title */
+}
+
+/* Stats Row */
+.t-stats-row {
+    display: flex;
+    gap: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 2rem;
+}
+
+.t-stat {
+    flex: 1;
+}
+
+.stat-icon {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: transparent;
+    stroke: white;
+    /* Outline style icon effect if supported, otherwise just color */
+    color: white;
+    opacity: 0.7;
+}
+
+.t-stat h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.t-stat p {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 1.4;
+}
+
+/* Right Image Column */
+.t-baker-img {
+    height: 600px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.t-floating-contact {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    background: rgba(180, 150, 130, 0.2);
+    /* Glassy brown tint */
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.phone-icon-circle {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.contact-text small {
+    font-size: 0.75rem;
+    opacity: 0.9;
+    margin-bottom: 3px;
+}
+
+.contact-text strong {
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 968px) {
+    .t-dark-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .t-baker-img {
+        height: 400px;
+    }
+}

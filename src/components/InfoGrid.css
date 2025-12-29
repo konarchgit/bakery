@@ -1,0 +1,219 @@
+.info-grid-section {
+    padding: 3rem 0;
+    background-color: var(--color-bg);
+    display: flex;
+    justify-content: center;
+}
+
+.info-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.info-card {
+    border-radius: 20px;
+    overflow: hidden;
+    height: 350px;
+    position: relative;
+}
+
+/* Image Cards Base - Moved to bottom with detailed styling */
+.image-card {
+    /* See bottom of file for updated style */
+}
+
+/* Info Overlay - Moved to bottom with updated gradient */
+.info-overlay {
+    /* See bottom of file */
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    align-self: flex-start;
+    font-weight: 600;
+}
+
+.card-bottom {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: white;
+}
+
+.arrow-circle {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text);
+    transform: rotate(-45deg);
+}
+
+/* Middle Card Specifics */
+.testimonial-quote {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-top: 1rem;
+}
+
+.card-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    color: white;
+}
+
+.google-rating {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.g-icon {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.stars {
+    color: #FFD700;
+    display: flex;
+    gap: 2px;
+}
+
+.review-avatars {
+    display: flex;
+}
+
+.sm-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background-color: #ddd;
+    margin-left: -10px;
+}
+
+.sm-avatar:first-child {
+    margin-left: 0;
+}
+
+/* Hours Card */
+.hours-card {
+    background-color: var(--color-bg-alt);
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.hours-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--color-text);
+    margin-bottom: 2rem;
+}
+
+.clock-icon {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 1.5rem;
+    opacity: 0.2;
+}
+
+.hours-list {
+    list-style: none;
+    margin-bottom: auto;
+}
+
+.hours-list li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.1);
+    padding-bottom: 0.5rem;
+}
+
+.hours-list li:last-child {
+    border-bottom: none;
+}
+
+.closed {
+    color: #d32f2f;
+    font-weight: 600;
+}
+
+.btn-full-width {
+    width: 100%;
+    background-color: var(--color-primary);
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-full-width:hover {
+    background-color: var(--color-secondary);
+}
+
+@media (max-width: 900px) {
+    .info-grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Image Cards Base */
+.image-card {
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease, background-size 10s ease;
+}
+
+.image-card:hover {
+    background-size: 110%;
+}
+
+/* Specific Card Styling to differentiate duplicate images */
+.card-croissant {
+    background-position: 20% center !important;
+    background-size: 200% !important;
+    /* Zoom in on left side */
+}
+
+.card-testimonial {
+    background-position: 80% center !important;
+    background-size: 200% !important;
+    /* Zoom in on right side */
+}
+
+.info-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.7));
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
